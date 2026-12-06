@@ -1,5 +1,15 @@
 网页电视,#group#
 
+视频,#genre#
+BL 哔哩哔哩,https://github.com/buhanzhe/ntv-plugin/releases/download/v1.0.7/bl.jar?sha256=44508531a0ccaa078a1d6d3a4d0ef4351e61c6e8f34bf01954b5dcaebf04a661
+TVBox,https://github.com/buhanzhe/ntv-plugin/releases/download/v1.0.7/tvbox.jar?sha256=f3d366ea6cacc74656d31101639a06fc47c63fa54e110adf4aa0fde3b9a068f6&url=https%3A%2F%2Fwww.xn--sss604efuw.cc%2Ftv
+文件浏览,https://github.com/buhanzhe/ntv-plugin/releases/download/v1.0.7/file-browser.jar?sha256=3efda8982647415f8a67e3adfa95139e9d2634bf4383f318972d28c0e021b14d
+
+
+
+
+
+
 动物台,#genre#
 
 CCTV9,webview://https://tv.cctv.com/live/cctvjilu/
